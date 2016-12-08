@@ -26,6 +26,6 @@ Here you can see the meetings:
 
 #Diagrams of Design:
 ###1. [Design Diagram Iteration 1 ](https://drive.google.com/open?id=0B2syu75kIw3QQ2ZwREdhMkI1SzA)
-###2. [Design Diagram Iteration 2 ](https://drive.google.com/open?id=0B2syu75kIw3QRjRIWWJRemIxT00)
+###2. [Design Diagram Iteration 2 ](https://drive.google.com/open?id=0B2syu75kIw3QZFN6RWRuS1FjV0E)
 ###3. [Design Diagram Iteration 3 ](https://drive.google.com/open?id=0B2syu75kIw3QcjhmUWFnNE1ra28)
 ###4. [Design Diagram Iteration 4 ](https://drive.google.com/open?id=0B2syu75kIw3QaWE1S280ZXg0TDQ)
