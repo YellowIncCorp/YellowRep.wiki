@@ -5,13 +5,15 @@ Here you can see the meetings:
 ###3. [Meeting 3](https://drive.google.com/open?id=1rDW-GxNyv1uA0-kuT5eralMjQ9ZCJ3VI81h73Vl_Ad8)
 ###4. [Meeting 4](https://drive.google.com/open?id=1Ly2vRH0pozAfwgr9V9eGQPeljbiKBOfcKgAMtNIxdsA)
 ###5. [Meeting 5](https://drive.google.com/open?id=1jQUaebBq1qw0rGcA-q3XmK1Z8-1plsyUwSsvvvCsDm8)
+###6. [Meeting 6](https://drive.google.com/open?id=1qgcwLofbnkedpjDkwGyVjwbnO5QKE5-9z3A-R2Mwkok)
 
 #Configuration Management:
 ###[Configuration Management](https://drive.google.com/open?id=0B-7y_ITz8ELMb3RyaE8zUjJzR0E)
 #Process Model:
 ###[Process Model](https://drive.google.com/open?id=0B-7y_ITz8ELMOEc1aXhBQXdXdUE)
-#Quality Model:
+#Quality :
 ###[Quality Model](https://drive.google.com/open?id=0B-7y_ITz8ELMcF9vVmpXM3lHT2c)
+###[Quality Management[()
 
 #Requeriment Analysis:
 ###[Requeriment Analysis](https://drive.google.com/open?id=0B-7y_ITz8ELMVktfYmUxcUtLdFk)
