@@ -13,7 +13,7 @@ Here you can see the meetings:
 ###[Process Model](https://drive.google.com/open?id=0B-7y_ITz8ELMOEc1aXhBQXdXdUE)
 #Quality :
 ###[Quality Model](https://drive.google.com/open?id=0B-7y_ITz8ELMcF9vVmpXM3lHT2c)
-###[Quality Management[()
+###[Quality Management](https://drive.google.com/open?id=0B-7y_ITz8ELMMkVhYWQ3Ml9zNGc)
 
 #Requeriment Analysis:
 ###[Requeriment Analysis](https://drive.google.com/open?id=0B-7y_ITz8ELMVktfYmUxcUtLdFk)
