@@ -7,7 +7,7 @@ Here you can see the meetings:
 ###5. [Meeting 5](https://drive.google.com/open?id=1jQUaebBq1qw0rGcA-q3XmK1Z8-1plsyUwSsvvvCsDm8)
 
 #Configuration Management:
-
+###[Configuration Management](https://drive.google.com/open?id=0B-7y_ITz8ELMb3RyaE8zUjJzR0E)
 #Process Model:
 ###[Process Model](https://drive.google.com/open?id=0B-7y_ITz8ELMOEc1aXhBQXdXdUE)
 #Quality Model:
@@ -17,6 +17,7 @@ Here you can see the meetings:
 ###[Requeriment Analysis](https://drive.google.com/open?id=0B-7y_ITz8ELMVktfYmUxcUtLdFk)
 
 #UDP Plan:
+###[Planification and Cost](https://drive.google.com/open?id=0B-7y_ITz8ELMYW1Ebmp2eHNCSWc)
 
 #Diagrams of Analysis:
 ###1. [Analysis Diagram Iteration 1 ](https://drive.google.com/open?id=0B7c7t3nJDaFbX0M3aHZNd2IzSTg)
